@@ -1,1 +1,5 @@
 .DS_Store
+# 可以使用package文件重新安装
+node_modules 
+# 可以重新用vite build出来
+dist
